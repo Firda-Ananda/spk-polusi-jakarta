@@ -1,6 +1,6 @@
 # SPK Prioritas Pengendalian Polusi Udara DKI Jakarta
 
-Aplikasi web Sistem Pendukung Keputusan (SPK) untuk menentukan prioritas wilayah pengendalian pencemaran udara di Provinsi DKI Jakarta. Perhitungan menggunakan metode Analytical Hierarchy Process (AHP) untuk pembobotan kriteria dan Simple Additive Weighting (SAW) untuk perangkingan wilayah berdasarkan 6 parameter ISPU (PM2.5, PM10, NO2, O3, SO2, dan CO).
+Website Sistem Pendukung Keputusan (SPK) untuk menentukan prioritas wilayah pengendalian pencemaran udara di Provinsi DKI Jakarta. Perhitungan menggunakan metode Analytical Hierarchy Process (AHP) untuk pembobotan kriteria dan Simple Additive Weighting (SAW) untuk perangkingan wilayah berdasarkan 6 parameter ISPU (PM2.5, PM10, NO2, O3, SO2, dan CO).
 
 Link website: https://spk-polusi-jakarta.vercel.app
 
